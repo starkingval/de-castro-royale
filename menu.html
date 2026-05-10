@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<h2>Starters</h2>
+
+<div class="card">Pepper Soup - ₦5000 <button onclick="addToCart('Pepper Soup',5000)">Add</button></div>
+<div class="card">Suya - ₦7000 <button onclick="addToCart('Suya',7000)">Add</button></div>
+<div class="card">Small Chops - ₦6000 <button onclick="addToCart('Small Chops',6000)">Add</button></div>
+
+<h2>Main Meals</h2>
+
+<div class="card">Jollof Rice - ₦4000 <button onclick="addToCart('Jollof Rice',4000)">Add</button></div>
+<div class="card">Abacha - ₦4500 <button onclick="addToCart('Abacha',4500)">Add</button></div>
+<div class="card">Nkwobi - ₦6500 <button onclick="addToCart('Nkwobi',6500)">Add</button></div>
+
+<div class="cart" onclick="checkout()">
+Cart (<span id="cartCount">0</span>)
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
